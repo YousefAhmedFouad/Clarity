@@ -1,0 +1,98 @@
+/* Mobile only */
+@media (max-width: 767.98px) {
+  .nav-link::after {
+    display: none;
+  }
+  #hero h1 {
+    font-size: 2.25rem;
+  }
+  .get-start-btn {
+    display: block;
+    width: 100%;
+  }
+  .sign-btn {
+    display: block;
+    width: 100%;
+  }
+  .dropdown-menu {
+    position: static !important;
+    width: 100%;
+    display: none;
+    margin-top: 0.5rem;
+    padding: 16px;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    max-height: 380px;
+    overflow-y: auto;
+  }
+  .contact-form-wrapper,
+  .contact-info {
+    padding: 2rem;
+  }
+}
+
+/* Tablet only */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .nav-link::after {
+    display: none;
+  }
+  #hero h1 {
+    font-size: 2.25rem;
+  }
+  .get-start-btn {
+    display: block;
+    width: 100%;
+  }
+  .sign-btn {
+    display: block;
+    width: 100%;
+  }
+  .contact-form-wrapper,
+  .contact-info {
+    padding: 2rem;
+  }
+}
+
+/* Desktop Only */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    padding: 32px;
+    border: 1px solid rgba(207, 207, 207, 0.2) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    left: -210% !important;
+    right: -770% !important;
+    display: block;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.3s;
+    visibility: hidden;
+  }
+  .dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .h2-header {
+    font-size: 4.5rem;
+    line-height: 1;
+  }
+  .h2-header-FAQ {
+    font-size: 3rem;
+  }
+  .my-width {
+    max-width: 90%;
+  }
+  .my-width-2 {
+    max-width: 70%;
+  }
+  .tech-nav-link {
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+  }
+  .services-h2 {
+    font-size: 3rem;
+  }
+}
